@@ -63,4 +63,6 @@ All of these worked: the screen and the faint button lights; the pads playing th
 volume; adding, repeating and clearing steps with SEQ + pad; FX + pad effects; a new beat with ARP; saving a pattern
 and loading it after a restart. It sounds good to its owner.
 
-Not checked: the processor load (not noted yet); Bluetooth and USB MIDI; long sessions; any other Elite.
+The CPU figure on the HOME page peaked at 28 %.
+
+Not checked: Bluetooth and USB MIDI; long sessions; any other Elite.
