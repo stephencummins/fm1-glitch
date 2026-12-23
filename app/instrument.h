@@ -324,7 +324,15 @@ unsigned groove_lock_parameter_count(unsigned track);
 const char *groove_lock_parameter_name(unsigned track, unsigned parameter);
 struct groove_project *groove_project_scratch(void); /* control-only, transient */
 /* Project sectors stay at 0..68 KiB; a single shared 456 KiB sample bank follows. */
-enum { GROOVE_SAMPLE_OFFSET = 69632, GROOVE_SAMPLE_BYTES = 466944,
+#if defined(__has_include)
+#if __has_include("smk_board.h")
+#include "smk_board.h" /* a board with less user flash (app/board-smk37) */
+#endif
+#endif
+#ifndef GROOVE_USER_SAMPLE_BYTES
+#define GROOVE_USER_SAMPLE_BYTES 466944
+#endif
+enum { GROOVE_SAMPLE_OFFSET = 69632, GROOVE_SAMPLE_BYTES = GROOVE_USER_SAMPLE_BYTES,
        GROOVE_FLASH_BYTES = GROOVE_SAMPLE_OFFSET + GROOVE_SAMPLE_BYTES };
 /* Five final sectors hold the four DX7 banks and tuning/session preferences.
  * New sample transfers stop before them. Larger legacy banks stay readable;
