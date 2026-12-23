@@ -3,8 +3,8 @@
 A port of Thomas Treu's [GLITCH](https://github.com/ttreu/fm1-glitch) (from commit b4ad498) to the SMK-37 Elite.
 GPL-3.0, as GLITCH. Not made, checked or supported by Thomas or M-VAVE.
 
-**Status (2026-12-23): it runs on one Elite, and its owner says it sounds good.** The controls, lights and saving have not been
-confirmed one by one yet. Install it at your own risk.
+**Status (2026-12-23): it runs on one Elite, and passed its hand tests there** ("Checked on an Elite", below).
+Install it at your own risk.
 
 **GLITCH's settings and patterns are kept at 0xC2000, where AISLING and SEQ-1 keep theirs, so they overwrite those.
 It may save a setting by itself at the first start. Back up first.**
@@ -55,8 +55,12 @@ be recovered.
   tuning and the sector after the end unchanged. The pad scan beside a model of the SDK's converter use.
 - `tests/run_native.sh`: all passed.
 
-Installed on an Elite 2026-12-23 over SEQ-1, with AISLING's `fm1_install.py`: it restarted and reports `SMK-37 Elite_8730200`.
+## Checked on an Elite (2026-12-23, one unit, by hand)
 
-It plays, and sounds good to its owner.
+Installed over SEQ-1, with AISLING's `fm1_install.py`: it restarted and reports `SMK-37 Elite_8730200`.
 
-Not confirmed one by one yet: the controls, lights and saving. Not measured: the processor load.
+All of these worked: the screen and the faint button lights; the pads playing the slots; SEQ PLAY and its light; K1 as the
+volume; adding, repeating and clearing steps with SEQ + pad; FX + pad effects; a new beat with ARP; saving a pattern
+and loading it after a restart. It sounds good to its owner.
+
+Not checked: the processor load (not noted yet); Bluetooth and USB MIDI; long sessions; any other Elite.
